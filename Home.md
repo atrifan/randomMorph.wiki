@@ -9,12 +9,6 @@ A random drawer.
 
 ##Model Arhitectural##
 
-###Backend###
-- Dictionary - componenta de dictionare care se ocupa cu verificatul cuvintelor in dicitonar
-- Engine - componenta care se ocupa de generat litere aleator
-- Player - componenta care se ocupa de primit input de la client, cheama DictionaryClass.isValid(cuvant) si ofera punctaj + alte validari adiacenta
-- PlayerController - WebSocketController - pentru bonus partea de multiplayer asculta pe evenimentele de emit de la client cu cuvinte si se leaga la PlayerClass dand punctaje inapoi pe canal
-
 ##Roluri##
 - Mihai Soare - Product Owner
 - Trifan Alexandru 
