@@ -39,35 +39,23 @@ A random drawer.
 - wiki: wiki: https://github.com/atrifan/randomMorph/wiki
 
 ##Tehnical Class Description:##
-* **color**:
 
-    `alegerea culorilor intr-un mod randomizat dar dintr-un range de culori`
+* **rgbaToColor**:
 
-* **setCircles**:
+    `converteste un cvadruplet de forma rgba intr-un obiect ce poate fi folosit pe post de culoare atribuita unei linii`
 
-    `pe baza unor puncte alese se calculeaza centrul pe axa OX, axa OY, raza maxima si raza minima si faza`
+* **generateColor**:
 
-* **draw**: 
+    `genereaza o culoare random`
 
-    `functie care se ocupa de desenarea efectiva`
+* **drawInfinity**: 
 
-* **export**
+    `functia care deseneaza un simbolul infinitului pe baza unor parametri care controleaza pozitia, unghiul de rotatie, dimensiunea, dimensiunea liniei de desenare si transparenta. Algoritmul pentru generarea simbolului foloseste ecuatia parametrica numita “Lemniscate of Bernoulli”`
 
-    `metoda care exporta canvasul in format imagine`
+* **drawBackground**
 
-* **startGenerate**
-
-    `metoda care incepe generarea random a punctelor`
-
-* **setLinePoints**
-
-    `metoda care seteaza punctul de inceput si de sfarsit al unei linii drepte asupra careia se vor aplica transformarile`
-
-##Architecture Diagrams##
-* [Class Diagram]
-* [Flow Diagram]
-
-
+    `deseneaza background-ul din simboluri de infinit plasate, rotite si colorate aleatoriu
+generateImage: functia care genereaza imaginea efectiva`
 
 ##Planning Diagram##
 * [Gannt Diagram](https://drive.google.com/file/d/0BwD86z7fDRpHcTFjMG1BVTBzY0E/view)
