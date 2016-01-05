@@ -7,8 +7,6 @@ A random drawer.
 - CANVAS
 - Modernizr
 
-##Model Arhitectural##
-
 ##Roluri##
 - Mihai Soare - Product Owner
 - Trifan Alexandru 
