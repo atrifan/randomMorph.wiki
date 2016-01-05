@@ -57,6 +57,10 @@ A random drawer.
     `deseneaza background-ul din simboluri de infinit plasate, rotite si colorate aleatoriu
 generateImage: functia care genereaza imaginea efectiva`
 
+* **generateImage**
+
+    `functia care genereaza imaginea efectiva`
+
 ##Planning Diagram##
 * [Gannt Diagram](https://drive.google.com/file/d/0BwD86z7fDRpHcTFjMG1BVTBzY0E/view)
 
